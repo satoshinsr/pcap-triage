@@ -2,7 +2,7 @@
 
 Reads a saved `.pcap` or `.pcapng` file and writes a Markdown report: who talked to whom, which protocols were used, what went over the wire in plaintext, and whether the DNS or TCP traffic deserves a closer look. It runs offline, uses scapy, and doesn't need tshark or an account anywhere.
 
-[How it works](docs/HOW_IT_WORKS.md) · [Build log](docs/BUILD_LOG.md) · [Sample report](examples/sample_report.md) · [Licence](LICENSE)
+[Field guide](docs/FIELD_GUIDE.md) · [How it works](docs/HOW_IT_WORKS.md) · [Build log](docs/BUILD_LOG.md) · [Sample report](examples/sample_report.md) · [Licence](LICENSE)
 
 Use it for the first ten minutes with an unfamiliar capture, before you open Wireshark and start filtering. It tells you where to look. It doesn't tell you what happened.
 
